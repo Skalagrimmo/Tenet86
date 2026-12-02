@@ -1,0 +1,6 @@
+{
+  "name": "СІТКА-86: Київ / Трипілля",
+  "description": "Імерсивна 3D FPS-RPG для Android та ПК у стилі українського ретро-кіберпанку 80-х–сьогодення: Поділ, Кардачі, Обухівський район та Трипільська ТЕЦ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
